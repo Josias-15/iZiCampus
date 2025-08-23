@@ -36,7 +36,7 @@ export default function PurchasesPage() {
     setLoading(true);
     try {
       // Mock purchases with exam data - in real app, this would come from backend
-      const mockPurchases = [
+      const mockPurchases: (Purchase & { exam: Exam })[] = [
         {
           id: '1',
           userId: user.id,
